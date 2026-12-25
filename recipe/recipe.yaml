@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.2.1"
+  version: "0.2.2"
 
 package:
   name: sphn
@@ -9,10 +9,10 @@ package:
 
 source:
   url: https://pypi.org/packages/source/s/sphn/sphn-${{ version }}.tar.gz
-  sha256: 3b19b1fece67d979d84080458bed545d1f55ddc5abac6ca5deae2672a184c7fe
+  sha256: 2d6f273a6244d99a57853ca158f74569f64e668bcf21cf31dfb57be5d93d5cfc
 
 build:
-  number: 1
+  number: 0
   script:
     - cargo-bundle-licenses --format yaml --output THIRDPARTY.yml
     - ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
