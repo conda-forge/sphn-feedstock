@@ -63,8 +63,8 @@ about:
   license_file:
     - LICENSE
     - THIRDPARTY.yml
-  homepage: https://github.com/LaurentMazare/sphn
-  repository: https://github.com/LaurentMazare/sphn
+  homepage: https://github.com/kyutai-labs/sphn
+  repository: https://github.com/kyutai-labs/sphn
 
 extra:
   recipe-maintainers:

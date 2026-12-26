@@ -3,13 +3,13 @@ About sphn-feedstock
 
 Feedstock license: [BSD-3-Clause](https://github.com/conda-forge/sphn-feedstock/blob/main/LICENSE.txt)
 
-Home: https://github.com/LaurentMazare/sphn
+Home: https://github.com/kyutai-labs/sphn
 
 Package license: Apache-2.0
 
 Summary: Python bindings to read/write audio files via the symphonia and opus crates
 
-Development: https://github.com/LaurentMazare/sphn
+Development: https://github.com/kyutai-labs/sphn
 
 sphn provides Python bindings for the symphonia and opus Rust crates.
 It can load a variety of audio file formats into numpy arrays and
